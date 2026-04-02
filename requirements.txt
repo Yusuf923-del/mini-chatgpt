@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────────
+#  Mini ChatGPT CLI - Ultimate Edition
+#  Dependencies
+# ─────────────────────────────────────────────────────────────
+
+# Core
+openai>=1.0.0
+colorama>=0.4.6
+python-dotenv>=1.0.0
+
+# Web Search
+duckduckgo-search>=4.0.0
+
+# File Q&A - PDF support
+PyMuPDF>=1.23.0
+
+# Data Analysis
+pandas>=2.0.0
+
+# Image support
+pillow>=10.0.0
+
+# Voice Input (requires portaudio system library)
+# Linux:   sudo apt-get install portaudio19-dev
+# macOS:   brew install portaudio
+# Windows: included automatically
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.13
+
+# Voice Output (Text-to-Speech)
+pyttsx3>=2.90
